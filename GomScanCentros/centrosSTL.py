@@ -12,9 +12,8 @@ def get_centroid_from_stl(file_path):
 
     return centroidMass, centroidGeometric, centroidBox
 
-# Example usage
 if __name__ == "__main__":
-    stl_file = r"D:\VisualStudio\Proyects\RoboticLab\modelsSTL\Car engine.stl"
+    stl_file = r"file_path"
     centroidMass, centroidGeometric, centroidBox = get_centroid_from_stl(stl_file)
     print(f"Centroid (Mass): {centroidMass}")
     print(f"Centroid (Geometric): {centroidGeometric}")
